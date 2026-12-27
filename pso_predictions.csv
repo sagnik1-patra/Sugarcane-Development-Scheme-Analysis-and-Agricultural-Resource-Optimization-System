@@ -1,0 +1,21 @@
+Scenario,Indicator,Unit,Baseline_Value,Assumed_Change_Percent,PSO_PKL_Prediction,PSO_H5_Prediction,PSO_Fitness,Prediction_Type
+Baseline,Area Coverage,Lakh Hectares,3.36,0.0,3.3600000000000025,3.359999895095825,-6.661338147750935e-17,Hypothetical Agricultural Scenario
+Baseline,Cane Production,Lakh Metric Tonnes,346.28,0.0,346.2799999999997,346.2799987792969,-6.661338147750935e-17,Hypothetical Agricultural Scenario
+Baseline,Physical Parasite Release,Hectares,10750.0,0.0,10750.000000000022,10750.0,-6.661338147750935e-17,Hypothetical Agricultural Scenario
+Baseline,Financial Parasite Release,Lakh Rupees,5.45,0.0,5.44999999999999,5.449999809265137,-6.661338147750935e-17,Hypothetical Agricultural Scenario
+Conservative,Area Coverage,Lakh Hectares,3.36,2.0,3.4272000000000027,3.4271998405456543,0.017077612792689798,Hypothetical Agricultural Scenario
+Conservative,Cane Production,Lakh Metric Tonnes,346.28,2.1500000000000004,353.7250199999997,353.7250061035156,0.017077612792689798,Hypothetical Agricultural Scenario
+Conservative,Physical Parasite Release,Hectares,10750.0,3.0,11072.500000000022,11072.5,0.017077612792689798,Hypothetical Agricultural Scenario
+Conservative,Financial Parasite Release,Lakh Rupees,5.45,1.0,5.50449999999999,5.504499912261963,0.017077612792689798,Hypothetical Agricultural Scenario
+Moderate,Area Coverage,Lakh Hectares,3.36,5.0,3.5280000000000027,3.5279998779296875,0.04092674677347558,Hypothetical Agricultural Scenario
+Moderate,Cane Production,Lakh Metric Tonnes,346.28,5.2,364.28655999999967,364.28656005859375,0.04092674677347558,Hypothetical Agricultural Scenario
+Moderate,Physical Parasite Release,Hectares,10750.0,7.000000000000001,11502.500000000022,11502.5,0.04092674677347558,Hypothetical Agricultural Scenario
+Moderate,Financial Parasite Release,Lakh Rupees,5.45,2.0,5.55899999999999,5.559000015258789,0.04092674677347558,Hypothetical Agricultural Scenario
+Resource Efficiency,Area Coverage,Lakh Hectares,3.36,8.0,3.6288000000000027,3.6287999153137207,0.06692525252525236,Hypothetical Agricultural Scenario
+Resource Efficiency,Cane Production,Lakh Metric Tonnes,346.28,7.400000000000001,371.9047199999997,371.90472412109375,0.06692525252525236,Hypothetical Agricultural Scenario
+Resource Efficiency,Physical Parasite Release,Hectares,10750.0,10.0,11825.000000000022,11825.0,0.06692525252525236,Hypothetical Agricultural Scenario
+Resource Efficiency,Financial Parasite Release,Lakh Rupees,5.45,-3.0,5.28649999999999,5.286499977111816,0.06692525252525236,Hypothetical Agricultural Scenario
+PSO Optimized,Area Coverage,Lakh Hectares,3.36,12.0,3.763200000000002,3.763199806213379,0.09938618012422343,Hypothetical Agricultural Scenario
+PSO Optimized,Cane Production,Lakh Metric Tonnes,346.28,11.049999999999999,384.5439399999997,384.5439453125,0.09938618012422343,Hypothetical Agricultural Scenario
+PSO Optimized,Physical Parasite Release,Hectares,10750.0,15.0,12362.500000000022,12362.5,0.09938618012422343,Hypothetical Agricultural Scenario
+PSO Optimized,Financial Parasite Release,Lakh Rupees,5.45,-5.0,5.1774999999999896,5.177499771118164,0.09938618012422343,Hypothetical Agricultural Scenario
