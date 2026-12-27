@@ -1,0 +1,5 @@
+Indicator,Unit,Historical_Value,Estimated_Baseline,AIS_Optimized_Value,Absolute_Change,Percentage_Change,Trend
+Area Coverage,Lakh Hectares,2.932,3.36,3.763200000000002,0.4032000000000022,12.000000000000066,Increased
+Cane Production,Lakh Metric Tonnes,297.58,346.28,384.5439399999997,38.26393999999971,11.049999999999917,Increased
+Physical Parasite Release,Hectares,10250.0,10750.0,12362.500000000022,1612.5000000000218,15.000000000000203,Increased
+Financial Parasite Release,Lakh Rupees,5.48,5.45,5.1774999999999896,-0.2725000000000106,-5.0000000000001945,Decreased

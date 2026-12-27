@@ -1,0 +1,21 @@
+Scenario,Indicator,Unit,Baseline_Value,Assumed_Change_Percent,PKL_Prediction,H5_Prediction,Expected_Value,Prediction_Type
+Baseline,Area Coverage,Lakh Hectares,3.36,0.0,3.3600000000000025,3.359999895095825,3.36,Hypothetical Scenario
+Baseline,Cane Production,Lakh Metric Tonnes,346.28,0.0,346.2799999999997,346.2799987792969,346.28,Hypothetical Scenario
+Baseline,Physical Parasite Release,Hectares,10750.0,0.0,10750.000000000022,10750.0,10750.0,Hypothetical Scenario
+Baseline,Financial Parasite Release,Lakh Rupees,5.45,0.0,5.44999999999999,5.449999809265137,5.45,Hypothetical Scenario
+Conservative Growth,Area Coverage,Lakh Hectares,3.36,2.0,3.4272000000000027,3.4271998405456543,3.4272,Hypothetical Scenario
+Conservative Growth,Cane Production,Lakh Metric Tonnes,346.28,3.0,356.6683999999997,356.66839599609375,356.66839999999996,Hypothetical Scenario
+Conservative Growth,Physical Parasite Release,Hectares,10750.0,2.0,10965.000000000022,10965.0,10965.0,Hypothetical Scenario
+Conservative Growth,Financial Parasite Release,Lakh Rupees,5.45,1.0,5.50449999999999,5.504499912261963,5.5045,Hypothetical Scenario
+Moderate Growth,Area Coverage,Lakh Hectares,3.36,5.0,3.5280000000000027,3.5279998779296875,3.528,Hypothetical Scenario
+Moderate Growth,Cane Production,Lakh Metric Tonnes,346.28,7.000000000000001,370.5195999999997,370.51959228515625,370.51959999999997,Hypothetical Scenario
+Moderate Growth,Physical Parasite Release,Hectares,10750.0,4.0,11180.000000000022,11180.0,11180.0,Hypothetical Scenario
+Moderate Growth,Financial Parasite Release,Lakh Rupees,5.45,3.0,5.61349999999999,5.613499641418457,5.6135,Hypothetical Scenario
+Resource Efficiency,Area Coverage,Lakh Hectares,3.36,5.0,3.5280000000000022,3.5279998779296875,3.528,Hypothetical Scenario
+Resource Efficiency,Cane Production,Lakh Metric Tonnes,346.28,10.0,380.9079999999997,380.9079895019531,380.908,Hypothetical Scenario
+Resource Efficiency,Physical Parasite Release,Hectares,10750.0,4.0,11180.000000000022,11180.0,11180.0,Hypothetical Scenario
+Resource Efficiency,Financial Parasite Release,Lakh Rupees,5.45,-3.0,5.28649999999999,5.286499977111816,5.2865,Hypothetical Scenario
+High Growth,Area Coverage,Lakh Hectares,3.36,10.0,3.6960000000000024,3.69599986076355,3.696,Hypothetical Scenario
+High Growth,Cane Production,Lakh Metric Tonnes,346.28,15.0,398.22199999999964,398.22198486328125,398.2219999999999,Hypothetical Scenario
+High Growth,Physical Parasite Release,Hectares,10750.0,10.0,11825.000000000022,11825.0,11825.000000000002,Hypothetical Scenario
+High Growth,Financial Parasite Release,Lakh Rupees,5.45,8.0,5.88599999999999,5.88599967956543,5.886000000000001,Hypothetical Scenario

@@ -1,0 +1,31 @@
+{
+    "evaluation_type": "Independent Hypothetical Scenario Evaluation",
+    "evaluation_samples": 500,
+    "historical_forecast_accuracy": null,
+    "models": [
+        {
+            "Model": "Linear Regression (PKL)",
+            "Normalized_MAE": 1.3602452497707417e-15,
+            "Normalized_MSE": 2.1774409876846538e-30,
+            "Normalized_RMSE": 1.4756154606416448e-15,
+            "R2_Score": 1.0,
+            "MAPE_Percent": 1.379846341036772e-13,
+            "Scenario_Agreement_Percent": 99.99999999999986
+        },
+        {
+            "Model": "Keras Linear Model (H5)",
+            "Normalized_MAE": 2.8603655011061326e-08,
+            "Normalized_MSE": 1.1942037938808599e-15,
+            "Normalized_RMSE": 3.4557253853291926e-08,
+            "R2_Score": 0.999999999999904,
+            "MAPE_Percent": 2.8707836567933418e-06,
+            "Scenario_Agreement_Percent": 99.99999712921634
+        }
+    ],
+    "limitations": [
+        "Dataset contains only two financial years.",
+        "The second financial year contains estimates.",
+        "Scenario agreement is not real forecasting accuracy.",
+        "Scenario predictions are conditional estimates."
+    ]
+}

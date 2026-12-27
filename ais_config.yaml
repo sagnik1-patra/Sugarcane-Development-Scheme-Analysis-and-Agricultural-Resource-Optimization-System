@@ -1,0 +1,86 @@
+project_name: Sugarcane Development Scheme Analysis and Agricultural Resource Optimization
+  System
+algorithm:
+  name: Artificial Immune System
+  method: Clonal Selection
+  population_size: 60
+  generations: 150
+  selected_antibodies: 15
+  clone_factor: 8
+  mutation_rate: 0.08
+  replacement_rate: 0.15
+  random_seed: 42
+constraints:
+  decision_names:
+  - Area_Growth
+  - Physical_Release_Growth
+  - Expenditure_Change
+  lower_bounds:
+  - 0.0
+  - 0.0
+  - -0.05
+  upper_bounds:
+  - 0.12
+  - 0.15
+  - 0.05
+  maintain_physical_release_coverage: true
+  prevent_cost_per_hectare_increase: true
+production_response_assumptions:
+  area_response: 0.65
+  physical_response: 0.25
+  financial_response: 0.1
+  empirically_validated: false
+objective_weights:
+  production_growth: 0.6
+  productivity_growth: 0.2
+  cost_reduction: 0.2
+optimization_results:
+  best_antibody:
+  - 0.12
+  - 0.15
+  - -0.05
+  best_affinity: 0.09938618012422343
+  baseline_values:
+  - 3.36
+  - 346.28
+  - 10750.0
+  - 5.45
+  optimized_values:
+  - 3.763200000000002
+  - 384.5439399999997
+  - 12362.500000000022
+  - 5.1774999999999896
+  percentage_changes:
+  - 12.000000000000066
+  - 11.049999999999917
+  - 15.000000000000203
+  - -5.0000000000001945
+  baseline_productivity: 103.05952380952381
+  optimized_productivity: 102.18535820578217
+  productivity_growth_percent: -0.8482142857144326
+  cost_reduction_percent: 17.3913043478264
+evaluation:
+  evaluation_type: Hypothetical Scenario Verification
+  evaluation_samples: 500
+  historical_forecast_accuracy: null
+  metrics:
+  - Model: AIS-PKL Scenario Engine
+    Normalized_MAE: 1.3593015601998103e-15
+    Normalized_MSE: 2.170421358223351e-30
+    Normalized_RMSE: 1.4732349976237162e-15
+    R2_Score: 1.0
+    MAPE_Percent: 1.2969987557202833e-13
+    Scenario_Agreement_Percent: 99.99999999999987
+  - Model: AIS-H5 Scenario Engine
+    Normalized_MAE: 2.8399147931568164e-08
+    Normalized_MSE: 1.174766222675102e-15
+    Normalized_RMSE: 3.427486283962493e-08
+    R2_Score: 0.9999999999986805
+    MAPE_Percent: 2.712195122478307e-06
+    Scenario_Agreement_Percent: 99.99999728780487
+limitations:
+- Dataset contains only two financial years.
+- The second financial year contains estimates.
+- Resource constraints and response coefficients are hypothetical planning assumptions.
+- AIS optimizes resource decisions, not model weights.
+- Scenario agreement is not real-world forecast accuracy.

@@ -1,0 +1,80 @@
+project_name: Sugarcane Development Scheme Analysis and Agricultural Resource Optimization
+  System
+dataset:
+  file_name: sugarcane_development_scheme_2012.csv
+  file_path: C:\Users\sagni\Downloads\Sugarcane Development Scheme Analysis and Agricultural
+    Resource Optimization System\sugarcane_development_scheme_2012.csv
+  total_rows: 4
+  total_columns: 4
+  historical_years: 2
+  previous_year: 2009-10(up to March 2010)
+  baseline_year: "2010-11(up to March 2011 \u2013 Estimated )"
+  baseline_is_estimated: true
+model:
+  type: Deterministic Scenario Estimation
+  pkl_algorithm: Linear Regression
+  h5_algorithm: Keras Linear Dense Model
+  input_features: 4
+  output_features: 4
+  scenario_samples: 1000
+  scenario_samples_are_synthetic: true
+  random_state: 42
+  scenario_change_range:
+  - -0.2
+  - 0.2
+  feature_names:
+  - Area_Change_Rate
+  - Production_Change_Rate
+  - Physical_Release_Change_Rate
+  - Financial_Release_Change_Rate
+  output_names:
+  - Area_Coverage
+  - Cane_Production
+  - Physical_Parasite_Release
+  - Financial_Parasite_Release
+  output_units:
+  - Lakh Hectares
+  - Lakh Metric Tonnes
+  - Hectares
+  - Lakh Rupees
+agricultural_analysis:
+  previous_values:
+    Area_Coverage: 2.932
+    Cane_Production: 297.58
+    Physical_Parasite_Release: 10250.0
+    Financial_Parasite_Release: 5.48
+  estimated_values:
+    Area_Coverage: 3.36
+    Cane_Production: 346.28
+    Physical_Parasite_Release: 10750.0
+    Financial_Parasite_Release: 5.45
+  growth_percentages:
+    Area_Coverage: 14.597544338335606
+    Cane_Production: 16.365347133543917
+    Physical_Parasite_Release: 4.878048780487805
+    Financial_Parasite_Release: -0.5474452554744571
+  previous_productivity: 101.49386084583901
+  estimated_productivity: 103.05952380952381
+  productivity_growth_percent: 1.5426183915329783
+  previous_cost_per_hectare: 53.46341463414634
+  estimated_cost_per_hectare: 50.69767441860465
+optimization:
+  objective: Improve agricultural productivity and resource utilization
+  proposed_algorithms:
+  - Artificial Immune System
+  - Particle Swarm Optimization
+  optimization_implemented: false
+validation:
+  scenario_verification_passed: true
+  historical_forecast_accuracy: null
+  limitation: Insufficient historical observations for reliable statistical forecast
+    validation.
+output_files:
+  h5_model: C:\Users\sagni\Downloads\Sugarcane Development Scheme Analysis and Agricultural
+    Resource Optimization System\model.h5
+  pkl_model: C:\Users\sagni\Downloads\Sugarcane Development Scheme Analysis and Agricultural
+    Resource Optimization System\model.pkl
+  yaml_config: C:\Users\sagni\Downloads\Sugarcane Development Scheme Analysis and
+    Agricultural Resource Optimization System\config.yaml
+  json_config: C:\Users\sagni\Downloads\Sugarcane Development Scheme Analysis and
+    Agricultural Resource Optimization System\config.json
